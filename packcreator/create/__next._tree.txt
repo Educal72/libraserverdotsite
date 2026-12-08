@@ -1,5 +1,6 @@
-:HL["/packcreator/_next/static/chunks/0suysdtp-db78.css","style"]
+:HL["/packcreator/_next/static/chunks/3leq-fjkd6a56.css","style"]
 :HL["/packcreator/_next/static/media/JetBrainsMono-s.p.3bbllrf5atoxl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/images/1024-1130-modified.png","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"create","h":96,"c":"$Q2"}]]
-0:{"b":"8v6tMDJx7N8FQ46XKRBxr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"L2wsRExd9vWy4xnWrKrqU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
