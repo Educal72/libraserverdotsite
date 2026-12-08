@@ -806,61 +806,74 @@
           data-active="false">
           <div class="panel-heading">
             <h2 data-i18n="panelPrivacyTitle">Stack de privacidad</h2>
-            <a href="/packcreator/" class="button">Pack Creator</a>
+
             <p data-i18n="panelPrivacyDesc">De-Googlear progresivamente, minimizar exposición a data brokers,
               local-first computing.</p>
           </div>
+          <div class="pack-cta">
 
-          <div class="privacy-image-wrap">
-            <div class="privacy-image-placeholder">
-              <img src="/images/privacypack.png" style="border-radius: 12px;">
+            <div class="privacy-image-wrap">
+              <div class="privacy-image-placeholder">
+                <img src="/images/privacypack.png" style="border-radius: 12px;">
+              </div>
             </div>
-          </div>
+            <div
+              style="display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--vp-c-bg-soft);border:1px solid var(--vp-c-divider);border-radius:12px;padding:20px 24px;margin-bottom:28px;">
+              <div>
+                <p style="margin:0 0 4px;font-weight:600;color:var(--vp-c-text-1);" data-i18n="packCtaTitle">¿Quieres tu
+                  propio Privacy Pack?</p>
+                <p style="margin:0;font-size:0.88rem;color:var(--vp-c-text-2);max-width:520px;" data-i18n="packCtaDesc">
+                  Elige las apps que usabas, muestra las alternativas privadas que usas ahora y descarga tu tarjeta.</p>
+              </div>
+              <a class="VPButton medium brand" href="/packcreator/" data-v-82c34717 style="text-decoration:none;"
+                data-i18n="packCtaBtn">Crear mi Pack</a>
+            </div>
 
-          <div class="privacy-list">
-            <div class="privacy-item">
-              <span class="dot"></span>
-              <div>
-                <p class="what">LibreWolf + Vanadium</p>
-                <p class="why" data-i18n="privWhy1">Navegación hardened en PC y Android</p>
+
+            <div class="privacy-list">
+              <div class="privacy-item">
+                <span class="dot"></span>
+                <div>
+                  <p class="what">LibreWolf + Bare Browser</p>
+                  <p class="why" data-i18n="privWhy1">Navegación hardened en PC y Android</p>
+                </div>
+              </div>
+              <div class="privacy-item">
+                <span class="dot"></span>
+                <div>
+                  <p class="what">Mullvad VPN</p>
+                  <p class="why" data-i18n="privWhy2">Vía exit node de Tailscale</p>
+                </div>
+              </div>
+              <div class="privacy-item">
+                <span class="dot"></span>
+                <div>
+                  <p class="what">AdGuard Home</p>
+                  <p class="why" data-i18n="privWhy3">DNS propio + listas Hagezi Pro++</p>
+                </div>
+              </div>
+              <div class="privacy-item">
+                <span class="dot"></span>
+                <div>
+                  <p class="what">Tuta Mail</p>
+                  <p class="why" data-i18n="privWhy4">Correo cifrado</p>
+                </div>
+              </div>
+              <div class="privacy-item">
+                <span class="dot"></span>
+                <div>
+                  <p class="what">Vaultwarden</p>
+                  <p class="why" data-i18n="privWhy5">Gestor de contraseñas autohospedado</p>
+                </div>
+              </div>
+              <div class="privacy-item">
+                <span class="dot"></span>
+                <div>
+                  <p class="what">Home Assistant</p>
+                  <p class="why" data-i18n="privWhy6">Control local de hogar inteligente</p>
+                </div>
               </div>
             </div>
-            <div class="privacy-item">
-              <span class="dot"></span>
-              <div>
-                <p class="what">Mullvad VPN</p>
-                <p class="why" data-i18n="privWhy2">Vía exit node de Tailscale</p>
-              </div>
-            </div>
-            <div class="privacy-item">
-              <span class="dot"></span>
-              <div>
-                <p class="what">AdGuard Home</p>
-                <p class="why" data-i18n="privWhy3">DNS propio + listas Hagezi Pro++</p>
-              </div>
-            </div>
-            <div class="privacy-item">
-              <span class="dot"></span>
-              <div>
-                <p class="what">Tuta Mail</p>
-                <p class="why" data-i18n="privWhy4">Correo cifrado</p>
-              </div>
-            </div>
-            <div class="privacy-item">
-              <span class="dot"></span>
-              <div>
-                <p class="what">Vaultwarden</p>
-                <p class="why" data-i18n="privWhy5">Gestor de contraseñas autohospedado</p>
-              </div>
-            </div>
-            <div class="privacy-item">
-              <span class="dot"></span>
-              <div>
-                <p class="what">Home Assistant</p>
-                <p class="why" data-i18n="privWhy6">Control local de hogar inteligente</p>
-              </div>
-            </div>
-          </div>
         </section>
 
       </main>
